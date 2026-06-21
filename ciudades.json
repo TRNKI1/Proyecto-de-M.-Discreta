@@ -1,0 +1,154 @@
+{
+    "criterio": "Distancia aproximada en kilómetros",
+    "ciudades": [
+        "New York",
+        "Boston",
+        "Washington",
+        "Philadelphia",
+        "Chicago",
+        "Detroit",
+        "Atlanta",
+        "Miami",
+        "Dallas",
+        "Houston",
+        "Denver",
+        "Las Vegas",
+        "Los Angeles",
+        "San Francisco",
+        "Seattle"
+    ],
+    "conexiones": [
+        {
+            "ciudad1": "New York",
+            "ciudad2": "Boston",
+            "distancia_km": 346,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "New York",
+            "ciudad2": "Philadelphia",
+            "distancia_km": 151,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "New York",
+            "ciudad2": "Washington",
+            "distancia_km": 365,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Philadelphia",
+            "ciudad2": "Washington",
+            "distancia_km": 225,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Philadelphia",
+            "ciudad2": "Chicago",
+            "distancia_km": 1220,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Washington",
+            "ciudad2": "Atlanta",
+            "distancia_km": 1030,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Boston",
+            "ciudad2": "Detroit",
+            "distancia_km": 1140,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Detroit",
+            "ciudad2": "Chicago",
+            "distancia_km": 455,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Chicago",
+            "ciudad2": "Denver",
+            "distancia_km": 1610,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Chicago",
+            "ciudad2": "Dallas",
+            "distancia_km": 1290,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Atlanta",
+            "ciudad2": "Miami",
+            "distancia_km": 1060,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Atlanta",
+            "ciudad2": "Dallas",
+            "distancia_km": 1160,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Dallas",
+            "ciudad2": "Houston",
+            "distancia_km": 385,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Houston",
+            "ciudad2": "Miami",
+            "distancia_km": 1550,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Dallas",
+            "ciudad2": "Denver",
+            "distancia_km": 1060,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Denver",
+            "ciudad2": "Las Vegas",
+            "distancia_km": 1210,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Las Vegas",
+            "ciudad2": "Los Angeles",
+            "distancia_km": 435,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Los Angeles",
+            "ciudad2": "San Francisco",
+            "distancia_km": 615,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "San Francisco",
+            "ciudad2": "Seattle",
+            "distancia_km": 1300,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Denver",
+            "ciudad2": "San Francisco",
+            "distancia_km": 2010,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Las Vegas",
+            "ciudad2": "San Francisco",
+            "distancia_km": 920,
+            "fuente": "Distancia aproximada por carretera"
+        },
+        {
+            "ciudad1": "Seattle",
+            "ciudad2": "Denver",
+            "distancia_km": 2130,
+            "fuente": "Distancia aproximada por carretera"
+        }
+    ]
+}
