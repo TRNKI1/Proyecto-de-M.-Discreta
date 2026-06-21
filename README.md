@@ -23,7 +23,7 @@ calculamos la ruta mas optima usando el algoritmo de Dijkstra, con una interfaz 
 
 #Instrucciones
 
-1.- Descargar el Proyecto como .zip
+1.- Descargar el Proyecto como .zip y descomprimir
 
 2.-abrir main.py
 
