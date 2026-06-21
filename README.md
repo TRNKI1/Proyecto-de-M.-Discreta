@@ -23,13 +23,15 @@ calculamos la ruta mas optima usando el algoritmo de Dijkstra, con una interfaz 
 
 #Instrucciones
 
-1.- Descargar ProyectoMDiscreta.zip
+1.- Descargar el Proyecto como .zip
 
 2.-abrir main.py
 
-3.-escribir el comando "pip install -r requirements.txt" para instalar las librerias
+3.- escribir el comando "cd (Ruta donde se ubique la carpetaa descomprimida de los archivos)
 
-4.- ejecutar el codigo
+4.-escribir el comando "python -m pip install -r requirements.txt" para instalar las librerias
+
+5.- ejecutar el codigo
 
 
 
